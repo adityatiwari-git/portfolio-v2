@@ -1,6 +1,6 @@
 # Aditya Tiwari
 
-[View the portfolio](https://adityatiwari-git.github.io/portfolio-v2/) · [Résumé](assets/resume.pdf)
+[View the portfolio](https://adityatiwari-git.github.io/portfolio-v2/) · [Resume](assets/resume.pdf)
 
 A personal portfolio for undergraduate research, training and internship applications in bioinformatics and machine learning.
 
@@ -18,14 +18,14 @@ Run `python -m http.server 8000` from the repository root, then visit [localhost
 
 - Edit the biography, project descriptions, education and contact links in `index.html`. Keep the title and social preview metadata in sync.
 - The header opens `assets/resume.pdf`. The contact section downloads the same file.
-- The visible portrait uses `assets/portrait.webp` with framing and grayscale handled by CSS. The original photo is retained in `assets/profile.jpg`.
-- The helix, ribbon and forecast illustrations are decorative. The linked repositories contain the project evidence.
-- `assets/share.jpg` is the social preview. Update it when the introduction or portrait changes.
-- Newsreader and DM Sans are self-hosted Latin subsets of the variable fonts from [Google Fonts](https://github.com/google/fonts). Both SIL Open Font Licenses are in `fonts/`.
+- The color portrait in `assets/aditya-tiwari.webp` was generated from the original photograph in `assets/profile.jpg`.
+- The project notes use native HTML disclosure controls. Each project links directly to its supporting work.
+- `assets/aditya-profile.jpg` is the social preview. Update it when the introduction or portrait changes.
+- Newsreader, DM Sans and Allura are self-hosted Latin subsets of fonts from [Google Fonts](https://github.com/google/fonts). The SIL Open Font Licenses are in `fonts/`.
 
 ## Accessibility and checks
 
-The content, section links and résumé work without JavaScript. JavaScript enhances the small-screen menu, active link, copy button and entry animations. Motion follows the visitor’s reduced-motion preference.
+The content, section links and resume work without JavaScript. JavaScript enhances the small-screen menu, active link, copy button and entry animations. Motion follows the visitor’s reduced-motion preference.
 
 When changing the layout, check keyboard access, Escape in the mobile menu, section links under the sticky header, email copying, PDF download and narrow screens down to 320 CSS pixels.
 
