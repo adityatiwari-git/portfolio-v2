@@ -1,59 +1,35 @@
-# Aditya Tiwari Portfolio — V2
+# Aditya Tiwari
 
-A modern personal portfolio website showcasing my projects, skills, internships, and journey across **Bioinformatics, Software Engineering, AI, and Full-Stack Development**.
+[View the portfolio](https://adityatiwari-git.github.io/portfolio-v2/) · [Résumé](assets/resume.pdf)
 
-## 🚀 Features
+A personal portfolio for undergraduate research, training and internship applications in bioinformatics and machine learning.
 
-- Responsive single-page design
-- Modern dark UI
-- Smooth animations and transitions
-- Skills, experience, learning direction, and project showcase
-- Resume download
-- Direct project GitHub links
-- Social/contact links
-- Accessible focus states and reduced-motion support
+## Selected work
 
-## 🛠️ Built With
+- [GenomeZ](https://github.com/adityatiwari-git/GenomeZ) — a collaborative scientific web application.
+- [Functional Sequence Characterization](https://github.com/adityatiwari-git/Functional_Sequence_Characterization) — a course project on the evidence for a possible protein function.
+- [Retail sales forecasting](https://github.com/adityatiwari-git/FUTURE_ML_01) — a comparison of next-day forecasts on a chronological test set.
 
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript
-- AOS (Animate On Scroll)
+## Run locally
 
-## 📂 Project Structure
+Run `python -m http.server 8000` from the repository root, then visit [localhost:8000](http://localhost:8000/). The site uses plain HTML, CSS and JavaScript and requires no build step.
 
-```text
-portfolio-v2/
-├── index.html
-├── css/
-│   └── style.css
-├── js/
-│   └── script.js
-└── assets/
-    ├── profile.jpg
-    └── resume.pdf
-```
+## Updating the site
 
-## 🌐 Live Demo
+- Edit the biography, project descriptions, education and contact links in `index.html`. Keep the title and social preview metadata in sync.
+- The header opens `assets/resume.pdf`. The contact section downloads the same file.
+- The visible portrait uses `assets/portrait.webp` with framing and grayscale handled by CSS. The original photo is retained in `assets/profile.jpg`.
+- The helix, ribbon and forecast illustrations are decorative. The linked repositories contain the project evidence.
+- `assets/share.jpg` is the social preview. Update it when the introduction or portrait changes.
+- Newsreader and DM Sans are self-hosted Latin subsets of the variable fonts from [Google Fonts](https://github.com/google/fonts). Both SIL Open Font Licenses are in `fonts/`.
 
-https://adityatiwari-git.github.io/portfolio-v2/
+## Accessibility and checks
 
-The site is deployed as a static GitHub Pages portfolio.
+The content, section links and résumé work without JavaScript. JavaScript enhances the small-screen menu, active link, copy button and entry animations. Motion follows the visitor’s reduced-motion preference.
 
-## 📬 Contact
+When changing the layout, check keyboard access, Escape in the mobile menu, section links under the sticky header, email copying, PDF download and narrow screens down to 320 CSS pixels.
 
-- GitHub: https://github.com/adityatiwari-git
-- LinkedIn: https://www.linkedin.com/in/er-aditya-tiwari/
-- Email: tiwariaditya28925@gmail.com
-
----
-
-**Portfolio V2** — a refreshed version of my personal portfolio focused on clearer project presentation and a stronger recruiter experience.
-
-Designed and developed by **Aditya Tiwari**.
-
-## 🤖 Scheduled Project Maintenance
+## Scheduled project maintenance
 
 This repository has its own GitHub Actions maintenance workflow. It is **repository-local**, so it uses GitHub's built-in `GITHUB_TOKEN` instead of a personal access token or cross-repository secret.
 
@@ -73,8 +49,3 @@ Assigned October 2026 dates:
 > **No meaningful change = no commit and no pull request.**
 
 The workflow does not use Claude, OpenAI, or another external AI coding service.
-
-
-## Accessibility Notes
-
-The portfolio already includes accessible focus states and reduced-motion support. These features help keyboard users navigate interactive elements and allow visitors who prefer reduced motion to use the site with fewer animation effects.

@@ -1,243 +1,167 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="B.Tech Bioinformatics undergraduate building full-stack Python software, data science pipelines, and AI workflows. Open to winter internships starting Dec 21, 2026.">
-    <link rel="canonical" href="https://adityatiwari-git.github.io/portfolio-v2/">
-    <meta property="og:title" content="Aditya Tiwari | Bioinformatics, Data Science & Python Developer">
-    <meta property="og:description" content="B.Tech Bioinformatics undergraduate building full-stack Python software, data science pipelines, and AI workflows. Open to winter internships starting Dec 21, 2026.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://adityatiwari-git.github.io/portfolio-v2/">
-    <meta name="twitter:card" content="summary">
-    <title>Aditya Tiwari | Bioinformatics, Data Science &amp; Python Developer</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css">
-    <meta name="theme-color" content="#07111f">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aditya Tiwari — Bioinformatics &amp; Computational Biology</title>
+  <meta name="description" content="Bioinformatics undergraduate at SHUATS, Prayagraj. Explore Aditya Tiwari’s work in scientific software, protein sequence analysis and machine learning.">
+  <meta name="theme-color" content="#faf9f5">
+  <link rel="canonical" href="https://adityatiwari-git.github.io/portfolio-v2/">
+  <meta property="og:title" content="Aditya Tiwari — Bioinformatics &amp; Computational Biology">
+  <meta property="og:description" content="Selected projects, research interests and experience in bioinformatics and machine learning.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://adityatiwari-git.github.io/portfolio-v2/">
+  <meta property="og:image" content="https://adityatiwari-git.github.io/portfolio-v2/assets/share.jpg">
+  <meta property="og:image:alt" content="Aditya Tiwari, bioinformatics undergraduate at SHUATS">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
 </head>
 <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-    <nav class="navbar navbar-expand-lg fixed-top custom-navbar">
-        <div class="container">
-            <a class="navbar-brand logo" href="#home" aria-label="Aditya Tiwari home">AT<span>.</span></a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
-                <i class="bi bi-list text-white fs-1"></i>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#learning">Learning</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-                </ul>
-            </div>
+  <a class="skip" href="#main-content">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .8a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2.22c-3.21.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.68-1.28-1.68-1.04-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.25-1.28-5.25-5.7 0-1.25.45-2.29 1.19-3.1-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a11.03 11.03 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06a4.48 4.48 0 0 1 1.19 3.1c0 4.43-2.7 5.4-5.27 5.69.42.36.78 1.06.78 2.14v3.23c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.2 1.5h17.6c1 0 1.7.7 1.7 1.7v17.6c0 1-.7 1.7-1.7 1.7H3.2c-1 0-1.7-.7-1.7-1.7V3.2c0-1 .7-1.7 1.7-1.7ZM5 9h3v10H5ZM6.5 4.4a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM10.2 9h2.9v1.35h.05c.4-.76 1.4-1.62 2.95-1.62 3.14 0 3.72 2.06 3.72 4.75V19h-3.06v-4.9c0-1.16-.02-2.66-1.62-2.66-1.63 0-1.88 1.27-1.88 2.57V19H10.2Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.4-8 12-8 12S4 15.4 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Aditya Tiwari, home">AT<span>.</span></a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="resume button" href="assets/resume.pdf" target="_blank" rel="noopener" aria-label="View résumé (PDF, new tab)">Résumé <svg aria-hidden="true"><use href="#external"/></svg></a>
+      <button class="toggle" type="button" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false" hidden><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main-content">
+    <div id="home"></div>
+    <section class="wrap intro" id="about" aria-labelledby="name">
+      <div class="bio">
+        <p class="status">Open to research internships</p>
+        <h1 id="name">Aditya Tiwari<span>.</span></h1>
+        <p class="role">Bioinformatics undergraduate at SHUATS</p>
+        <p class="summary">I build Python tools for analysing DNA and protein sequences. I’m interested in how machine learning can help us infer a protein’s function from its sequence.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">View projects <svg aria-hidden="true"><use href="#down"/></svg></a>
+          <a class="button" href="#contact"><svg aria-hidden="true"><use href="#mail"/></svg> Get in touch</a>
         </div>
-    </nav>
-
-    <main id="main-content">
-        <section id="home" class="hero-section">
-            <div class="container">
-                <div class="row align-items-center hero-row">
-                    <div class="col-lg-6">
-                        <p class="hero-greeting">Hello, I'm</p>
-                        <h1 class="hero-title">Aditya Tiwari</h1>
-                        <p class="hero-subtitle">I build practical software for biological data, automation & intelligent workflows.</p>
-                        <div class="availability-badge" role="status"><i class="bi bi-calendar2-check" aria-hidden="true"></i> Open to Winter Internships <span aria-hidden="true">·</span> Starting Dec 21, 2026</div>
-                        <p class="hero-description">
-                            Bioinformatics undergraduate • Developer • AI enthusiast • Problem solver
-                            <span id="typing-text"></span><span class="cursor">|</span>
-                        </p>
-                        <div class="hero-buttons">
-                            <a href="#projects" class="btn btn-primary custom-btn">View Projects</a>
-                            <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn btn-outline-light custom-btn-outline">Download Resume</a>
-                        </div>
-                        <div class="social-links mt-4">
-                            <a href="https://github.com/adityatiwari-git" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                            <a href="https://www.linkedin.com/in/er-aditya-tiwari/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                            <a href="mailto:tiwariaditya28925@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
-                        </div>
-                    </div>
-                    <div class="col-lg-6 text-center">
-                        <div class="image-wrapper">
-                            <div class="glow-circle"></div>
-                            <img src="assets/profile.jpg" alt="Aditya Tiwari" class="profile-img" width="340" height="340" decoding="async" fetchpriority="high">
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="about" class="about-section">
-            <div class="container">
-                <div class="row align-items-center g-5">
-                    <div class="col-lg-6">
-                        <span class="eyebrow">ABOUT ME</span>
-                        <h2 class="section-title">Curious about biology. Obsessed with building.</h2>
-                        <p class="about-text">I'm Aditya Tiwari, a B.Tech Bioinformatics student at SHUATS with a growing focus on software engineering, AI and computational biology.</p>
-                        <p class="about-text">I learn by turning ideas into working projects, debugging what breaks, and improving what I build. My current direction is the intersection of <strong>Bioinformatics × Software Engineering × AI</strong>.</p>
-                    </div>
-                    <div class="col-lg-6">
-                        <div class="row g-4">
-                            <div class="col-6"><div class="stat-card"><h3>9.52</h3><p>1st Sem SGPA</p></div></div>
-                            <div class="col-6"><div class="stat-card"><h3>2+</h3><p>Internships</p></div></div>
-                            <div class="col-6"><div class="stat-card"><h3>10+</h3><p>Projects & Experiments</p></div></div>
-                            <div class="col-6"><div class="stat-card"><h3>2025</h3><p>B.Tech Started</p></div></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="skills-section">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <span class="eyebrow">TOOLKIT</span>
-                    <h2 class="section-title">Skills I'm building with</h2>
-                    <p class="section-lead">A focused toolkit across software development, bioinformatics and AI.</p>
-                </div>
-
-                <div class="skill-category">
-                    <h4>Programming</h4>
-                    <div class="skills-grid">
-                        <div class="skill-card">Python</div><div class="skill-card">C / C++</div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4>Web & Backend</h4>
-                    <div class="skills-grid">
-                        <div class="skill-card">HTML / CSS</div><div class="skill-card">JavaScript</div><div class="skill-card">Bootstrap</div><div class="skill-card">React</div><div class="skill-card">Django</div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4>Data & Databases</h4>
-                    <div class="skills-grid">
-                        <div class="skill-card">MySQL</div><div class="skill-card">SQLite</div><div class="skill-card">Supabase</div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4>Data Science &amp; ML</h4>
-                    <div class="skills-grid">
-                        <div class="skill-card">NumPy</div><div class="skill-card">Pandas</div><div class="skill-card">Scikit-learn</div><div class="skill-card">Biopython</div><div class="skill-card">Matplotlib</div><div class="skill-card">Seaborn</div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4>Bioinformatics</h4>
-                    <div class="skills-grid">
-                        <div class="skill-card">Sequence Analysis</div><div class="skill-card">FASTA</div><div class="skill-card">BLAST</div><div class="skill-card">NCBI / PubMed</div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h4>AI & Tools</h4>
-                    <div class="skills-grid">
-                        <div class="skill-card">Generative AI</div><div class="skill-card">Prompt Engineering</div><div class="skill-card">Git / GitHub</div><div class="skill-card">VS Code</div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="experience-section">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <span class="eyebrow">EXPERIENCE</span>
-                    <h2 class="section-title">Learning beyond the classroom</h2>
-                </div>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <span class="timeline-date">Jan 2026 – Feb 2026</span>
-                            <h4>Python Developer Intern</h4><h5>Saiket Systems</h5>
-                            <p>Developed modular Python scripts and automated data-processing workflows, streamlining repetitive file handling, validation, and backend task execution using clean, maintainable code.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <span class="timeline-date">Sep 2025 – Nov 2025</span>
-                            <h4>Web Development Intern</h4><h5>ByteMinder</h5>
-                            <p>Engineered responsive frontend layouts and reusable UI components using semantic HTML5, modern CSS3, and Git-based collaborative workflows across multi-page web interfaces.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-content">
-                            <span class="timeline-date">2026</span>
-                            <h4>Technical Training & Learning</h4><h5>Project-based development</h5>
-                            <p>Continuing hands-on learning across Python, Django, databases, AI, bioinformatics and modern development workflows.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects-section">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <span class="eyebrow">SELECTED WORK</span>
-                    <h2 class="section-title">Projects I've built</h2>
-                    <p class="section-lead">A small selection of projects and experiments. The first two are my current flagship builds.</p>
-                </div>
-                <div class="row g-4">
-                    <div class="col-lg-6"><div class="project-card featured-project"><span class="project-number">01 · FLAGSHIP</span><h4>GenomeZ</h4><p>A Django-based DNA sequence analyzer for practical bioinformatics workflows, including sequence transformations, GC/ATGC analysis, protein translation, motif and ORF finding, file uploads and reports.</p><div class="project-tags"><span>Python</span><span>Django</span><span>Bioinformatics</span></div><div class="project-actions">
-                            <a href="https://genomez.onrender.com/" target="_blank" rel="noopener noreferrer" class="project-link">View Project <i class="bi bi-box-arrow-up-right"></i></a>
-                            <a href="https://github.com/adityatiwari-git/GenomeZ" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i class="bi bi-github"></i></a>
-                            <p class="project-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Note: Hosted on Render free tier — initial wake-up may take ~30–40s.</p>
-                        </div></div></div>
-                    <div class="col-lg-6"><div class="project-card featured-project"><span class="project-number">02 · COMPLETED</span><h4>Accord-HMS</h4><p>A Django hospital management system covering patients, doctors, departments, appointments, profiles, gallery and administrative workflows.</p><div class="project-tags"><span>Django</span><span>Bootstrap</span><span>SQLite</span></div><div class="project-actions">
-                            <a href="https://github.com/adityatiwari-git/Accord-HMS" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i class="bi bi-github"></i></a>
-                        </div></div></div>
-                    <div class="col-lg-6"><div class="project-card"><span class="project-number">03</span><h4>FinTrack</h4><p>Personal finance dashboard exploring structured data, responsive interfaces and frontend application workflows.</p><div class="project-tags"><span>React</span><span>Web App</span></div><div class="project-actions">
-                            <a href="https://fintrackdashboard.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link">View Project <i class="bi bi-box-arrow-up-right"></i></a>
-                            <a href="https://github.com/adityatiwari-git/FinTrack-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">GitHub <i class="bi bi-github"></i></a>
-                        </div></div></div>
-                    <div class="col-lg-6"><div class="project-card"><span class="project-number">04</span><h4>Bioinformatics Work</h4><p>Biological sequence analysis work covering functional characterization and practical sequence-processing exercises.</p><div class="project-tags"><span>Python</span><span>FASTA</span><span>Bioinformatics</span></div><a href="https://github.com/adityatiwari-git/Functional_Sequence_Characterization" target="_blank" rel="noopener" class="project-link">GitHub <i class="bi bi-github"></i></a></div></div>
-                    <div class="col-lg-6"><div class="project-card"><span class="project-number">05</span><h4>Retail Demand Forecasting</h4><p>An end-to-end machine-learning workflow for retail sales forecasting with transaction cleaning, time-series feature engineering, model comparison, chronological evaluation and business insights.</p><div class="project-tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span></div><a href="https://github.com/adityatiwari-git/FUTURE_ML_01" target="_blank" rel="noopener" class="project-link">GitHub <i class="bi bi-github"></i></a></div></div>
-                    <div class="col-lg-6"><div class="project-card"><span class="project-number">06</span><h4>RoleFit</h4><p>An explainable resume-screening prototype that extracts skills, compares candidates against job requirements, ranks role fit and highlights skill gaps through a CLI and Streamlit workflow.</p><div class="project-tags"><span>Python</span><span>NLP</span><span>TF-IDF</span></div><a href="https://github.com/adityatiwari-git/FUTURE_ML_03" target="_blank" rel="noopener" class="project-link">GitHub <i class="bi bi-github"></i></a></div></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="learning" class="learning-section">
-            <div class="container">
-                <div class="text-center mb-5">
-                    <span class="eyebrow">CURRENTLY BUILDING</span><h2 class="section-title">Learn → Build → Debug → Improve</h2>
-                    <p class="section-lead">I don't wait until I know everything before building. Projects are how I turn learning into experience.</p>
-                </div>
-                <div class="row g-4">
-                    <div class="col-lg-4"><div class="learning-card"><i class="bi bi-code-slash"></i><h4>Software Engineering</h4><p>Strengthening Python, Django, backend development, databases, APIs and full-stack fundamentals.</p></div></div>
-                    <div class="col-lg-4"><div class="learning-card"><i class="bi bi-dna"></i><h4>Computational Biology</h4><p>Going deeper into sequence analysis, biological data and practical bioinformatics workflows.</p></div></div>
-                    <div class="col-lg-4"><div class="learning-card"><i class="bi bi-robot"></i><h4>AI & GenAI</h4><p>Exploring generative AI, prompt engineering and ways to build useful AI-powered applications.</p></div></div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact-section">
-            <div class="container text-center">
-                <span class="eyebrow">GET IN TOUCH</span><h2 class="section-title contact-title">Let's build something useful.</h2>
-                <p class="contact-text">I'm open to internships, projects, research opportunities, hackathons and collaborations.</p>
-                <div class="contact-links">
-                    <a href="mailto:tiwariaditya28925@gmail.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
-                    <a href="https://github.com/adityatiwari-git" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                    <a href="https://www.linkedin.com/in/er-aditya-tiwari/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                </div>
-                <a class="btn btn-primary custom-btn mt-4" href="mailto:tiwariaditya28925@gmail.com">Email me</a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="footer"><div class="container text-center"><p>© 2026 Aditya Tiwari · Still learning, still building.</p></div></footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
-    <script src="js/script.js" defer></script>
+        <div class="social">
+          <a href="https://github.com/adityatiwari-git"><svg aria-hidden="true"><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/er-aditya-tiwari/"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
+          <span><svg aria-hidden="true"><use href="#pin"/></svg>Prayagraj, India</span>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="plate">
+          <div class="frame">
+            <img src="assets/portrait.webp" alt="Aditya Tiwari" width="1050" height="1865" fetchpriority="high">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap section" id="projects" aria-labelledby="work-title">
+      <div class="heading">
+        <h2 id="work-title">Selected projects<span>.</span></h2>
+        <a class="link" href="https://github.com/adityatiwari-git?tab=repositories">All repositories <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+      <div class="cards">
+        <article>
+          <div class="art"><img src="assets/genomez.webp" width="960" height="510" alt=""></div>
+          <div class="card-body">
+            <p class="label">Scientific software</p>
+            <h3>GenomeZ</h3>
+            <p>Gauri Mishra and I built a web app for exploring DNA, RNA and protein sequences. Users can compare composition, find motifs and download a report without writing code.</p>
+            <div class="tags"><span>Python</span><span>Django</span><span>FASTA</span></div>
+            <div class="links"><a class="link" href="https://github.com/adityatiwari-git/GenomeZ">Source code <svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a class="link" href="https://genomez.onrender.com/">Live app <svg aria-hidden="true"><use href="#external"/></svg></a></div>
+          </div>
+        </article>
+        <article>
+          <div class="art"><img src="assets/protein.webp" width="960" height="510" alt=""></div>
+          <div class="card-body">
+            <p class="label">Computational biology</p>
+            <h3>Protein characterisation</h3>
+            <p>I used sequence similarity to explore the possible function of an uncharacterised protein. The matches suggested a role in amino acid metabolism. Confirming that role would require experimental evidence.</p>
+            <div class="tags"><span>Biopython</span><span>BLASTp</span><span>UniProt</span></div>
+            <div class="links"><a class="link" href="https://github.com/adityatiwari-git/Functional_Sequence_Characterization">Read the study notes <svg aria-hidden="true"><use href="#external"/></svg></a></div>
+          </div>
+        </article>
+        <article>
+          <div class="art"><img src="assets/forecast.webp" width="960" height="510" alt=""></div>
+          <div class="card-body">
+            <p class="label">Machine learning</p>
+            <h3>Retail sales forecasting</h3>
+            <p>I tested next-day sales forecasts on 70 days of UCI retail data. Random forest had the lowest mean absolute error, while gradient boosting did better when large errors counted more.</p>
+            <div class="tags"><span>pandas</span><span>scikit-learn</span></div>
+            <div class="links"><a class="link" href="https://github.com/adityatiwari-git/FUTURE_ML_01">View the analysis <svg aria-hidden="true"><use href="#external"/></svg></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section background" id="experience" aria-labelledby="experience-title">
+      <div class="education">
+        <h2 id="experience-title">Experience <br>&amp; education<span>.</span></h2>
+        <div class="academic">
+          <p class="label">2025 – 2029</p>
+          <h3>B.Tech in Bioinformatics</h3>
+          <p>Sam Higginbottom University of Agriculture, Technology and Sciences, Prayagraj</p>
+          <strong>CGPA 9.45 / 10</strong>
+        </div>
+      </div>
+      <div class="roles">
+        <div>
+          <p class="label">2026</p>
+          <h3>Computational research &amp; scientific writing</h3>
+          <p>BioInfoX · Training</p>
+        </div>
+        <div>
+          <p class="label">June – July 2026</p>
+          <h3>Summer trainee <span>· Techpile</span></h3>
+          <p>I built <a href="https://github.com/adityatiwari-git/Accord-HMS">Accord-HMS</a>, a Django application that connects patient records, doctors and appointment schedules in a relational database.</p>
+        </div>
+        <div>
+          <p class="label">January – February 2026</p>
+          <h3>Python developer intern <span>· Saiket Systems</span></h3>
+          <p>I wrote Python scripts to automate repetitive data entry and built a command-line contact book for adding, viewing and searching records.</p>
+        </div>
+        <div>
+          <p class="label">Scientific community</p>
+          <p>Volunteer with ISCB Regional Student Group India and member of the Association for Olfaction Research.</p>
+        </div>
+      </div>
+    </section>
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+        <div>
+          <h2 id="contact-title">Get in touch<span>.</span></h2>
+          <p>I’m looking for research internships and training in computational biology, scientific Python and machine learning. I’d love to hear about your team’s work.</p>
+        </div>
+        <div class="reach">
+          <div class="email">
+            <a href="mailto:tiwariaditya28925@gmail.com">tiwariaditya28925@gmail.com</a>
+            <button class="copy" type="button" aria-label="Copy email address" title="Copy email address" hidden><svg aria-hidden="true"><use href="#copy"/></svg></button>
+            <small role="status"></small>
+          </div>
+          <div class="links">
+            <a class="link" href="https://github.com/adityatiwari-git">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="link" href="https://www.linkedin.com/in/er-aditya-tiwari/">LinkedIn <svg aria-hidden="true"><use href="#external"/></svg></a>
+            <a class="link" download="Aditya-Tiwari-Resume.pdf" href="assets/resume.pdf">Résumé <svg aria-hidden="true"><use href="#down"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© Aditya Tiwari <a class="link" href="#home">Back to top <svg aria-hidden="true"><use href="#down"/></svg></a></div></footer>
 </body>
 </html>

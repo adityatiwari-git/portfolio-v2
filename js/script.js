@@ -1,59 +1,83 @@
-// =========================
-// TYPING EFFECT
-// =========================
+const menu = document.querySelector('#nav');
+const toggle = document.querySelector('.toggle');
+const links = [...menu.querySelectorAll('a')];
+const sections = links.map(link => document.querySelector(link.hash));
+const header = document.querySelector('header');
 
-const roles = [
-    "Bioinformatics Developer",
-    "AI Builder",
-    "Full-Stack Learner",
-    "Computational Biology Explorer"
-];
-
-let roleIndex = 0;
-const typingText = document.getElementById("typing-text");
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-function changeRole() {
-    if(!typingText) return;
-
-    typingText.textContent = roles[roleIndex];
-    roleIndex++;
-
-    if(roleIndex >= roles.length){
-        roleIndex = 0;
-    }
+function setOpen(open) {
+  menu.classList.toggle('open', open);
+  toggle.setAttribute('aria-expanded', String(open));
 }
+function closeMenu() { setOpen(false); }
 
-changeRole();
-
-if(!reducedMotion){
-    setInterval(changeRole, 2000);
-}
-
-// =========================
-// ACTIVE NAVBAR
-// =========================
-
-const sections = document.querySelectorAll("section");
-const navLinks = document.querySelectorAll(".nav-link");
-const navbarCollapse = document.getElementById("navbarNav");
-
-window.addEventListener("scroll", () => {
-    let current = "";
-
-    sections.forEach(section => {
-        const sectionTop = section.offsetTop - 150;
-
-        if(window.scrollY >= sectionTop){
-            current = section.getAttribute("id");
-        }
-    });
-
-    navLinks.forEach(link => {
-        link.classList.remove("active");
-
-        if(link.getAttribute("href") === `#${current}`){
-            link.classList.add("active");
-        }
-    });
+toggle.hidden = false;
+document.documentElement.classList.add('enhanced');
+toggle.addEventListener('click', () => {
+  const opening = !menu.classList.contains('open');
+  setOpen(opening);
+  if (opening) links[0].focus({preventScroll: true});
 });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.classList.contains('open')) {
+    closeMenu();
+    toggle.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (!toggle.contains(event.target)) closeMenu();
+});
+document.addEventListener('focusin', event => {
+  if (!header.contains(event.target)) closeMenu();
+});
+matchMedia('(max-width: 760px)').addEventListener('change', closeMenu);
+
+// The final section can be shorter than the viewport.
+function syncNavigation() {
+  const bottom = scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+  const threshold = header.offsetHeight + innerHeight * 0.22;
+  let current = 0;
+  sections.forEach((section, index) => {
+    if (section.getBoundingClientRect().top <= threshold) current = index;
+  });
+  if (bottom) current = sections.length - 1;
+  links.forEach((link, index) => {
+    if (index === current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+}
+syncNavigation();
+window.addEventListener('scroll', syncNavigation, {passive:true});
+window.addEventListener('resize', syncNavigation);
+
+const copy = document.querySelector('.copy');
+const message = document.querySelector('.email small');
+if (navigator.clipboard?.writeText) {
+  copy.hidden = false;
+  let expiry;
+  copy.addEventListener('click', async () => {
+    const email = document.querySelector('.email a');
+    try {
+      await navigator.clipboard.writeText(email.textContent);
+      message.textContent = 'Email copied';
+    } catch {
+      const selection = window.getSelection();
+      selection.selectAllChildren(email);
+      message.textContent = 'Email selected · copy manually';
+    }
+    clearTimeout(expiry);
+    expiry = setTimeout(() => { message.textContent = ''; }, 3000);
+  });
+}
+
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('arrive');
+      observer.unobserve(entry.target);
+    }
+  });
+  document.querySelectorAll('article, .roles > div').forEach(item => {
+    if (item.getBoundingClientRect().top >= innerHeight) observer.observe(item);
+  });
+}
